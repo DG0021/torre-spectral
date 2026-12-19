@@ -1,0 +1,122 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Torre Spectral</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div id="stage" aria-hidden="true">
+  <div class="halo h0"></div><div class="halo h1"></div><div class="halo h2"></div><div class="halo h3"></div>
+  <canvas id="stars"></canvas>
+  <div class="fog a"></div><div class="fog b"></div>
+  <svg id="tower" role="img" aria-label="Ilustração da Torre Spectral: quatro plataformas flutuantes conectadas por energia"></svg>
+  <canvas id="fx"></canvas>
+</div>
+
+<header class="nav">
+  <a class="brand" href="#home" aria-label="Spectral Pixels, início">
+    <img class="logo-img" alt="" width="26" height="34"><span>Spectral Pixels</span>
+  </a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav id="menu" aria-label="Principal"><ul>
+    <li><a href="#home" data-i="0">Home</a></li>
+    <li><a href="#projetos" data-i="1">Projetos</a></li>
+    <li><a href="#sobre" data-i="2">Sobre</a></li>
+    <li><a href="#contato" data-i="3">Contato</a></li>
+  </ul></nav>
+</header>
+
+<div id="dots" aria-label="Andares da torre">
+  <a href="#home" data-i="0" aria-label="Entrada"><i></i><b>Entrada</b></a>
+  <a href="#projetos" data-i="1" aria-label="Andar 01, Projetos"><i></i><b>01 · Projetos</b></a>
+  <a href="#sobre" data-i="2" aria-label="Andar 02, Sobre nós"><i></i><b>02 · Sobre nós</b></a>
+  <a href="#contato" data-i="3" aria-label="Andar 03, Contato"><i></i><b>03 · Contato</b></a>
+</div>
+<button id="top" aria-label="Voltar ao topo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<main id="conteudo">
+  <section class="floor" id="home" data-i="0" aria-label="Entrada">
+    <div class="hero-in"><div class="wrap">
+      <div class="hero-copy">
+        <img class="hero-logo" alt="Logotipo da Spectral Pixels" width="48" height="64">
+        <span class="fl-tag" style="--c1:var(--coral);--c2:var(--amber)">Entrada · Torre Spectral</span>
+        <h1 class="grad">Spectral Pixels</h1>
+        <div class="sub">We build ideas into digital experiences.</div>
+        <p class="d" style="margin-top:12px">Estúdio independente de desenvolvimento de software. Unimos interface, código e imaginação para erguer produtos digitais andar por andar.</p>
+        <a class="cue" href="#projetos"><span></span>Role para explorar a torre</a>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="floor" id="projetos" data-i="1" aria-labelledby="t-proj"><div class="wrap">
+    <div class="f-head rv">
+      <span class="fl-tag">Andar 01 · Projetos</span>
+      <h2 id="t-proj">Galeria de portais</h2>
+      <p>Cada imagem abre um portal com a ficha completa do projeto.</p>
+      <span class="demo-note">Projetos fictícios, criados apenas como demonstração. Não são trabalhos reais da equipe.</span>
+    </div>
+    <div class="chips rv" role="group" aria-label="Filtrar por categoria" id="chips"></div>
+    <div class="gallery" id="gallery"></div>
+  </div></section>
+
+  <section class="floor split" id="sobre" data-i="2" aria-labelledby="t-sobre"><div class="wrap">
+    <div class="f-head rv">
+      <span class="fl-tag">Andar 02 · Sobre nós</span>
+      <h2 id="t-sobre">Dois construtores, uma torre</h2>
+      <p class="story">A Spectral Pixels nasceu da vontade de dois estudantes de tecnologia de transformar ideias em produtos que funcionam e encantam. O estúdio é independente e está no começo da subida: cada projeto é um andar novo, construído com cuidado.</p>
+    </div>
+    <div class="cards2">
+      <article class="card rv">
+           <div class="photo">
+    <img src="assets/Foto de perfil universal.jpeg" alt="Richard de Sousa Belo">
+     </div>
+        <h3>Diogo Pereira Santos</h3><div class="role">Frontend &amp; UI/UX</div>
+        <ul><li>Análise e Desenvolvimento de Sistemas</li><li>UNOPAR · 2º semestre</li></ul>
+      </article>
+      <article class="card rv">
+    <div class="photo">
+    <img src="assets/Foto de perfil universal.jpeg" alt="Richard de Sousa Belo">
+     </div>
+        <h3>Richard de Sousa Belo</h3><div class="role">Backend</div>
+        <ul><li>Engenharia de Software</li><li>UniCesumar · 3º módulo</li></ul>
+      </article>
+    </div>
+    <div class="vals rv">
+      <div class="val"><b>FILOSOFIA</b><span>Tecnologia deve parecer mágica por fora e ser rigorosa por dentro.</span></div>
+      <div class="val"><b>CLAREZA</b><span>Interfaces simples, código legível, decisões explicadas.</span></div>
+      <div class="val"><b>APRENDIZADO</b><span>Cada entrega ensina algo que sobe para o próximo andar.</span></div>
+      <div class="val"><b>CUIDADO</b><span>Acessibilidade e desempenho entram desde o primeiro rascunho.</span></div>
+    </div>
+  </div></section>
+
+  <section class="floor" id="contato" data-i="3" aria-labelledby="t-cont"><div class="wrap">
+    <div class="f-head rv">
+      <span class="fl-tag" style="justify-content:center">Andar 03 · Contato</span>
+      <h2 id="t-cont" class="grad">Vamos construir o próximo andar?</h2>
+      <p>Tem uma ideia, um produto para desenhar ou um sistema para criar? Atravesse o portal e conte o que você imagina.</p>
+    </div>
+    <div class="portal-big rv" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><radialGradient id="pg"><stop offset="0" stop-color="#ff4fa3" stop-opacity=".9"/><stop offset=".55" stop-color="#8a4dff" stop-opacity=".35"/><stop offset="1" stop-color="#e535c9" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="100" cy="100" r="96" fill="url(#pg)" class="pulse"/>
+        <g class="spin" fill="none" stroke="#ff4fa3" stroke-width="1.5"><circle cx="100" cy="100" r="80" stroke-dasharray="4 8"/><polygon points="100,28 162,136 38,136" stroke="#c9a5ff" stroke-opacity=".7"/></g>
+        <circle cx="100" cy="100" r="52" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/><circle cx="100" cy="100" r="8" fill="#fff"/></svg>
+    </div>
+    <a class="btn rv" href="#contato" id="cbtn" aria-describedby="cnote">Iniciar conversa</a>
+    <p id="cnote" class="rv" style="color:var(--mut);font-size:.82rem;margin-top:10px">Botão ilustrativo. O canal de contato será ligado quando os endereços oficiais forem definidos.</p>
+    <div class="contact-row rv">
+      <div class="slot"><b>E-mail</b>Espaço reservado</div>
+      <div class="slot"><b>Github</b><a href="https://github.com/Spectral-Pixels">Spectral Pixels</a></div>
+      <div class="slot"><b>LinkedIn</b>Espaço reservado</div>
+      <div class="slot"><b>Instagram</b>Espaço reservado</div>
+    </div>
+  </div></section>
+</main>
+<footer>© Spectral Pixels · Protótipo visual com dados demonstrativos</footer>
+
+<div id="ghost" aria-hidden="true"><div class="gbob"><div id="gsp"></div></div><div id="gsay"></div></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="pm" id="pm"></div></dialog>
+<script src="script.js"></script>
+</body></html>
